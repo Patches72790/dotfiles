@@ -71,6 +71,9 @@
             home-manager = {
               # include the home-manager module
               users.plharvey = import ./darwin/home.nix;
+              useGlobalPks = true;
+              useUserPackages = true;
+              backupFileExtension = "backup";
 
               extraSpecialArgs = {
                 pkgs = (pkgFn "plharvey" nixpkgs-darwin);

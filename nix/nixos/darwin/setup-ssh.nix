@@ -36,7 +36,6 @@ let
   };
 in
 {
-  # If importing into Home Manager (home.nix), comment out the line above and uncomment below:
   home.packages = [ setup-ssh ];
 }
 
