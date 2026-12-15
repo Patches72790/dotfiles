@@ -2,6 +2,7 @@
 
   imports = [
     ../manjaro/zsh
+    ./setup-ssh.nix
   ];
 
   home.packages = with pkgs; [
@@ -9,7 +10,7 @@
     unstable.obsidian
     unstable.vscode
     unstable.neovim
-    unstable.jetbrains.idea
+    unstable.intellij-idea
     unstable.opentofu
     jdk25_headless
     maven
