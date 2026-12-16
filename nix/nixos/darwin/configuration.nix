@@ -35,7 +35,7 @@
       fzf
       ripgrep
       git
-      awscli
+      awscli2
       tomcat10
       sshpass
       tree
